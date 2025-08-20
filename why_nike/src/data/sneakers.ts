@@ -1,0 +1,391 @@
+import { Sneaker } from '../types';
+
+export const sneakers: Sneaker[] = [
+  {
+    id: '1',
+    name: 'Air Jordan 1 Retro High OG',
+    price: 170,
+    image: 'https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Basketball',
+    sizes: [7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 11.5, 12],
+    colors: ['Black/Red', 'White/Black', 'Royal Blue'],
+    description: 'The Air Jordan 1 Retro High OG remixes the classic design',
+    features: ['Premium leather upper', 'Air-sole unit', 'Rubber outsole']
+  },
+  {
+    id: '2',
+    name: 'Nike Air Max 270',
+    price: 150,
+    image: 'https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Triple White', 'Black/White', 'Blue/Orange'],
+    description: 'Inspired by two icons of big Air: the Air Max 180 and Air Max 93',
+    features: ['270-degree Air unit', 'Mesh upper', 'Rubber outsole']
+  },
+  {
+    id: '3',
+    name: 'Nike Dunk Low',
+    price: 110,
+    image: 'https://images.pexels.com/photos/2529157/pexels-photo-2529157.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11],
+    colors: ['White/Black', 'University Blue', 'Grey/White'],
+    description: 'Created for the hardwood but taken to the streets',
+    features: ['Leather upper', 'Foam midsole', 'Rubber outsole']
+  },
+  {
+    id: '4',
+    name: 'Nike Air Force 1 07',
+    price: 90,
+    image: 'https://images.pexels.com/photos/1598508/pexels-photo-1598508.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12, 13],
+    colors: ['Triple White', 'Triple Black', 'White/Red'],
+    description: 'The radiance lives on in the Nike Air Force 1 07',
+    features: ['Leather upper', 'Nike Air cushioning', 'Pivot points']
+  },
+  {
+    id: '5',
+    name: 'Nike React Infinity Run Flyknit 3',
+    price: 160,
+    image: 'https://images.pexels.com/photos/2529146/pexels-photo-2529146.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Running',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Black/White', 'White/Blue', 'Grey/Orange'],
+    description: 'A comfortable, reliable shoe that\'s engineered to help reduce running injuries',
+    features: ['Flyknit upper', 'Nike React foam', 'Wider forefoot']
+  },
+  {
+    id: '6',
+    name: 'Nike Zoom Freak 4',
+    price: 130,
+    image: 'https://images.pexels.com/photos/1464625/pexels-photo-1464625.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Basketball',
+    sizes: [7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 11.5, 12, 13],
+    colors: ['Multi-Color', 'Black/White', 'Green/Gold'],
+    description: 'Giannis\' speed and athleticism make him a tough cover',
+    features: ['Zoom Air units', 'External heel counter', 'Rubber outsole']
+  },
+  {
+    id: '7',
+    name: 'Nike Air Max 90',
+    price: 90,
+    image: 'https://images.pexels.com/photos/1598506/pexels-photo-1598506.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['White/Grey/Red', 'Triple Black', 'Infrared'],
+    description: 'Nothing as fly, nothing as comfortable, nothing as proven',
+    features: ['Visible Air-sole unit', 'Waffle outsole', 'Padded collar']
+  },
+  {
+    id: '8',
+    name: 'Nike Blazer Mid 77 Vintage',
+    price: 100,
+    image: 'https://images.pexels.com/photos/2529151/pexels-photo-2529151.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11],
+    colors: ['White/Black', 'White/Orange', 'Black/White'],
+    description: 'In the \'70s, Nike was the new shoe on the block',
+    features: ['Leather and synthetic upper', 'Vintage finish', 'Rubber outsole']
+  },
+  {
+    id: '9',
+    name: 'Nike Air Zoom Pegasus 39',
+    price: 130,
+    image: 'https://images.pexels.com/photos/1598507/pexels-photo-1598507.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Running',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Black/White', 'White/Blue', 'Grey/Orange'],
+    description: 'A responsive shoe that\'s ready for your everyday miles',
+    features: ['Nike React foam', 'Zoom Air unit', 'Engineered mesh']
+  },
+  {
+    id: '10',
+    name: 'Nike LeBron 20',
+    price: 200,
+    image: 'https://images.pexels.com/photos/2529149/pexels-photo-2529149.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Basketball',
+    sizes: [7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 11.5, 12, 13, 14],
+    colors: ['Multi-Color', 'Black/Red', 'White/Gold'],
+    description: 'The latest in LeBron\'s signature line',
+    features: ['Max Air units', 'Lightweight foam', 'Durable outsole']
+  },
+  // Continue with more sneakers...
+  {
+    id: '11',
+    name: 'Nike Air Max 97',
+    price: 170,
+    image: 'https://images.pexels.com/photos/1598510/pexels-photo-1598510.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Silver Bullet', 'Triple Black', 'White/Red'],
+    description: 'Inspired by bullet trains, the Air Max 97',
+    features: ['Full-length visible Air', 'Reflective details', 'Wavy design lines']
+  },
+  {
+    id: '12',
+    name: 'Nike Court Vision Low',
+    price: 65,
+    image: 'https://images.pexels.com/photos/1598511/pexels-photo-1598511.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['White/Black', 'Triple White', 'Navy/White'],
+    description: 'A fresh take on a classic basketball look',
+    features: ['Synthetic leather upper', 'Foam midsole', 'Rubber outsole']
+  },
+  {
+    id: '13',
+    name: 'Nike Metcon 8',
+    price: 130,
+    image: 'https://images.pexels.com/photos/2529152/pexels-photo-2529152.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Training',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Black/White', 'Grey/Pink', 'White/Blue'],
+    description: 'The gold standard for weight training returns',
+    features: ['React foam', 'Rope wrap', 'Removable Hyperlift plate']
+  },
+  {
+    id: '14',
+    name: 'Nike SB Dunk Low Pro',
+    price: 95,
+    image: 'https://images.pexels.com/photos/1598512/pexels-photo-1598512.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Skateboarding',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['White/Black', 'Navy/Red', 'Green/White'],
+    description: 'Created for the skate community',
+    features: ['Padded tongue', 'Zoom Air unit', 'Grippy outsole']
+  },
+  {
+    id: '15',
+    name: 'Nike Air VaporMax 2023 FK',
+    price: 200,
+    image: 'https://images.pexels.com/photos/1598513/pexels-photo-1598513.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Triple Black', 'White/Grey', 'Multi-Color'],
+    description: 'Revolutionary Air technology meets modern design',
+    features: ['VaporMax Air technology', 'Flyknit upper', '360-degree visibility']
+  },
+  {
+    id: '16',
+    name: 'Nike Kyrie 7',
+    price: 130,
+    image: 'https://images.pexels.com/photos/1598514/pexels-photo-1598514.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Basketball',
+    sizes: [7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 11.5, 12, 13],
+    colors: ['Multi-Color', 'Black/White', 'Blue/Orange'],
+    description: 'Kyrie\'s signature shoe for quick cuts and fast breaks',
+    features: ['Zoom Air Turbo', 'Curved outsole', 'Lightweight design']
+  },
+  {
+    id: '17',
+    name: 'Nike Air Huarache',
+    price: 90,
+    image: 'https://images.pexels.com/photos/1598515/pexels-photo-1598515.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Triple White', 'Black/White', 'Grey/Red'],
+    description: 'Designed to fit like a sock',
+    features: ['Neoprene upper', 'Heel cage', 'Phylon midsole']
+  },
+  {
+    id: '18',
+    name: 'Nike Free RN 5.0',
+    price: 100,
+    image: 'https://images.pexels.com/photos/1598516/pexels-photo-1598516.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Running',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Black/White', 'Grey/Pink', 'Navy/White'],
+    description: 'Flexible design that moves with your foot',
+    features: ['Free sole', 'Flyknit upper', 'Tri-star outsole']
+  },
+  {
+    id: '19',
+    name: 'Nike Air Max Plus',
+    price: 170,
+    image: 'https://images.pexels.com/photos/1598517/pexels-photo-1598517.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Triple Black', 'Sunset', 'Blue/White'],
+    description: 'Inspired by nature and designed for the streets',
+    features: ['Tuned Air technology', 'TPU overlays', 'Wavy design lines']
+  },
+  {
+    id: '20',
+    name: 'Nike Cortez',
+    price: 70,
+    image: 'https://images.pexels.com/photos/1598518/pexels-photo-1598518.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['White/Red/Blue', 'Triple Black', 'White/Black'],
+    description: 'The original Nike running shoe',
+    features: ['Leather upper', 'Foam midsole', 'Herringbone outsole']
+  },
+  // Adding 15 more to reach 35 total
+  {
+    id: '21',
+    name: 'Nike Air Max 1',
+    price: 90,
+    image: 'https://images.pexels.com/photos/1598519/pexels-photo-1598519.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['White/Grey/Red', 'Anniversary Red', 'Patta Waves'],
+    description: 'The shoe that started the Air Max revolution',
+    features: ['Visible Air-sole unit', 'Premium materials', 'Classic styling']
+  },
+  {
+    id: '22',
+    name: 'Nike ZoomX Vaporfly NEXT% 2',
+    price: 250,
+    image: 'https://images.pexels.com/photos/1598520/pexels-photo-1598520.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Running',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Bright Mango', 'Rawdacious', 'Black/White'],
+    description: 'The fast you want, with a feeling of ease',
+    features: ['ZoomX foam', 'Carbon fiber plate', 'Flyknit upper']
+  },
+  {
+    id: '23',
+    name: 'Nike Ja 1',
+    price: 110,
+    image: 'https://images.pexels.com/photos/1598521/pexels-photo-1598521.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Basketball',
+    sizes: [7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 11.5, 12, 13],
+    colors: ['Hunger', 'Day One', 'Spider Verse'],
+    description: 'Ja Morant\'s first signature shoe',
+    features: ['Zoom Air units', 'Lightweight design', 'Multidirectional traction']
+  },
+  {
+    id: '24',
+    name: 'Nike Air Max SC',
+    price: 60,
+    image: 'https://images.pexels.com/photos/1598522/pexels-photo-1598522.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Triple White', 'White/Black', 'Navy/White'],
+    description: 'Inspired by heritage running',
+    features: ['Synthetic leather', 'Foam midsole', 'Rubber outsole']
+  },
+  {
+    id: '25',
+    name: 'Nike Air Jordan 4 Retro',
+    price: 210,
+    image: 'https://images.pexels.com/photos/1598523/pexels-photo-1598523.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Basketball',
+    sizes: [7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 11.5, 12, 13],
+    colors: ['Black Cat', 'White Cement', 'Bred'],
+    description: 'MJ\'s fourth signature model',
+    features: ['Premium materials', 'Air-sole units', 'Mesh panels']
+  },
+  {
+    id: '26',
+    name: 'Nike Revolution 6',
+    price: 65,
+    image: 'https://images.pexels.com/photos/1598524/pexels-photo-1598524.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Running',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Black/White', 'Grey/Pink', 'Navy/White'],
+    description: 'Comfortable support for everyday runs',
+    features: ['Soft foam midsole', 'Computer-engineered mesh', 'Durable outsole']
+  },
+  {
+    id: '27',
+    name: 'Nike Dunk High',
+    price: 125,
+    image: 'https://images.pexels.com/photos/1598525/pexels-photo-1598525.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Black/White', 'Syracuse', 'Kentucky'],
+    description: 'The original basketball icon goes high',
+    features: ['Premium leather', 'Padded collar', 'Vintage basketball look']
+  },
+  {
+    id: '28',
+    name: 'Nike Air Force 1 High',
+    price: 120,
+    image: 'https://images.pexels.com/photos/1598526/pexels-photo-1598526.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Triple White', 'Triple Black', 'Wheat'],
+    description: 'The AF1 legend gets a high-top upgrade',
+    features: ['Premium leather', 'Nike Air cushioning', 'High-top silhouette']
+  },
+  {
+    id: '29',
+    name: 'Nike Zoom Fly 5',
+    price: 160,
+    image: 'https://images.pexels.com/photos/1598527/pexels-photo-1598527.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Running',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['White/Black', 'Volt/Black', 'Pink/White'],
+    description: 'Run long, run fast, run far',
+    features: ['ZoomX foam', 'Carbon fiber plate', 'Engineered mesh']
+  },
+  {
+    id: '30',
+    name: 'Nike Air Max 2090',
+    price: 150,
+    image: 'https://images.pexels.com/photos/1598528/pexels-photo-1598528.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['White/Black/Red', 'Triple Black', 'Grey/Blue'],
+    description: 'The future of Air Max',
+    features: ['Nike Air technology', 'Lightweight design', 'Futuristic aesthetic']
+  },
+  {
+    id: '31',
+    name: 'Nike Blazer Low 77',
+    price: 90,
+    image: 'https://images.pexels.com/photos/1598529/pexels-photo-1598529.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['White/Black', 'White/Orange', 'Navy/White'],
+    description: 'Classic basketball style with vintage vibes',
+    features: ['Vintage treatment', 'Durable leather', 'Low-top silhouette']
+  },
+  {
+    id: '32',
+    name: 'Nike Air Jordan 11 Retro',
+    price: 220,
+    image: 'https://images.pexels.com/photos/1598530/pexels-photo-1598530.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Basketball',
+    sizes: [7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 11.5, 12, 13, 14],
+    colors: ['Bred', 'Concord', 'Space Jam'],
+    description: 'MJ\'s most iconic championship shoe',
+    features: ['Patent leather', 'Carbon fiber plate', 'Translucent outsole']
+  },
+  {
+    id: '33',
+    name: 'Nike Mercurial Vapor 15',
+    price: 275,
+    image: 'https://images.pexels.com/photos/1598531/pexels-photo-1598531.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Soccer',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Volt/Black', 'White/Blue', 'Pink/Black'],
+    description: 'Built for the fastest players on the planet',
+    features: ['Vaporposite+ upper', 'Air Zoom unit', 'Speed cage']
+  },
+  {
+    id: '34',
+    name: 'Nike Air Max 95',
+    price: 170,
+    image: 'https://images.pexels.com/photos/1598532/pexels-photo-1598532.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Lifestyle',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Grey/Neon', 'Triple Black', 'White/Red'],
+    description: 'Inspired by human anatomy',
+    features: ['Visible Air units', 'Gradient upper', 'Anatomical design']
+  },
+  {
+    id: '35',
+    name: 'Nike Tiempo Legend 10',
+    price: 230,
+    image: 'https://images.pexels.com/photos/1598533/pexels-photo-1598533.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Soccer',
+    sizes: [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    colors: ['Black/White', 'White/Gold', 'Blue/Orange'],
+    description: 'Touch perfected for the modern game',
+    features: ['Premium K-leather', 'All Conditions Control', 'FlyTouch Lite engineered leather']
+  }
+];
